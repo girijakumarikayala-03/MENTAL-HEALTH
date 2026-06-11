@@ -1,0 +1,156 @@
+<html>
+<head>
+<title>Pydantic Expectation Suite</title>
+<style>
+body { font-family: Arial; background:#f4f6f8; padding:20px; }
+h1 { color:#2c3e50; }
+table { width:100%; border-collapse: collapse; }
+th, td { padding:10px; border:1px solid #ddd; }
+th { background:#2c3e50; color:white; }
+</style>
+</head>
+<body>
+
+<h1>📘 Pydantic Expectation Suite</h1>
+
+<table>
+<tr>
+<th>Column</th>
+<th>Type</th>
+<th>Required</th>
+<th>Constraints</th>
+</tr>
+
+<tr>
+<td>subject</td>
+<td><class 'str'></td>
+<td>Yes</td>
+<td>MinLen(min_length=1)</td>
+</tr>
+
+<tr>
+<td>window_index</td>
+<td><class 'int'></td>
+<td>Yes</td>
+<td>Ge(ge=1)</td>
+</tr>
+
+<tr>
+<td>heart_rate</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>rmssd</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>sdnn</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>pnn50</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>meannn</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>ecg_std</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>ecg_skew</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>ecg_max</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>ecg_min</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>eda_mean</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>eda_std</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>eda_max</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>eda_min</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>scr_count</td>
+<td><class 'int'></td>
+<td>Yes</td>
+<td>Ge(ge=1)</td>
+</tr>
+
+<tr>
+<td>scr_amplitude</td>
+<td><class 'float'></td>
+<td>Yes</td>
+<td>Ge(ge=0.0)</td>
+</tr>
+
+<tr>
+<td>emotion</td>
+<td><class 'str'></td>
+<td>Yes</td>
+<td>MinLen(min_length=1)</td>
+</tr>
+
+<tr>
+<td>emotion_label</td>
+<td><class 'int'></td>
+<td>Yes</td>
+<td>Ge(ge=1)</td>
+</tr>
+</table></body></html>

@@ -1,0 +1,473 @@
+Logging to: cell_outputs/cell_outputs.txt
+
+========================================
+Cell 1
+========================================
+(1497, 19)
+shape: (5, 10)
++---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------+
+| subject | window_index | heart_rate | rmssd     | sdnn      | pnn50    | meannn     | ecg_std  | ecg_skew  | ecg_max  |
+| ---     | ---          | ---        | ---       | ---       | ---      | ---        | ---      | ---       | ---      |
+| str     | f64          | f64        | f64       | f64       | f64      | f64        | f64      | f64       | f64      |
++=======================================================================================================================+
+| S10     | 3.0          | 85.718271  | 23.434562 | 35.307019 | 4.761905 | 700.068027 | 0.132417 | -0.303551 | 0.785843 |
+|---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------|
+| S10     | 4.0          | 91.340058  | 10.296967 | 24.315188 | 0.0      | 656.948052 | 0.140377 | 0.187384  | 0.821457 |
+|---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------|
+| S10     | 5.0          | 97.777274  | 9.497116  | 30.461998 | 0.0      | 613.647416 | 0.16141  | 0.368519  | 0.838211 |
+|---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------|
+| S10     | 6.0          | 99.170468  | 6.251357  | 14.448415 | 0.0      | 604.880952 | 0.15844  | 0.366408  | 0.871902 |
+|---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------|
+| S10     | 7.0          | 103.165175 | 5.703342  | 16.066397 | 0.0      | 581.542857 | 0.161326 | 0.32708   | 0.827225 |
++---------+--------------+------------+-----------+-----------+----------+------------+----------+-----------+----------+
+
+========================================
+Cell 2
+========================================
+
+========================================
+Cell 3
+========================================
+
+GE Validation (raw) Completed
+Success        : False
+Evaluated      : 27
+Successful     : 25
+Success %      : 92.59
+Saved in     : c:\Users\DELL\Desktop\Mental_Health_project\GE
+Report HTML : c:\Users\DELL\Desktop\Mental_Health_project\GE\raw_GE_report.html
+Suite HTML  : c:\Users\DELL\Desktop\Mental_Health_project\GE\raw_GE_suite.html
+JSON Report : c:\Users\DELL\Desktop\Mental_Health_project\GE\raw_GE.json
+
+========================================
+Cell 4
+========================================
+
+========================================
+Cell 5
+========================================
+
+Cerberus Validation (raw) Completed
+HTML Report : c:\Users\DELL\Desktop\Mental_Health_project\cerberus_reports\raw_cerberus_report.html
+
+Cerberus Suite Generated
+HTML: c:\Users\DELL\Desktop\Mental_Health_project\cerberus_reports\raw_cerberus_suite.html
+
+========================================
+Cell 6
+========================================
+
+========================================
+Cell 7
+========================================
+
+Pydantic Validation (raw) Completed
+HTML Report : c:\Users\DELL\Desktop\Mental_Health_project\pydantic_reports\raw_pydantic_report.html
+JSON Report : c:\Users\DELL\Desktop\Mental_Health_project\pydantic_reports\raw_pydantic_report.json
+
+Pydantic Suite Generated
+HTML: c:\Users\DELL\Desktop\Mental_Health_project\pydantic_reports\pydantic_expectation_suite.html
+
+========================================
+Cell 8
+========================================
+
+Outlier Count (IQR = 3):
+window_index → 0
+heart_rate → 11
+rmssd → 11
+sdnn → 6
+pnn50 → 0
+meannn → 0
+ecg_std → 0
+ecg_skew → 0
+ecg_max → 199
+ecg_min → 0
+Box Plot saved at: c:\Users\DELL\Desktop\Mental_Health_project\visualization\eda_boxplot.png
+Violin Plot saved at: c:\Users\DELL\Desktop\Mental_Health_project\visualization\eda_violinplot.png
+
+========================================
+Cell 9
+========================================
+
+✅ Preprocessing complete
+Shape: (1055, 23)
+
+========================================
+Cell 10
+========================================
+
+GE Validation (processed) Completed
+Success        : True
+Evaluated      : 31
+Successful     : 31
+Success %      : 100.0
+Saved in     : c:\Users\DELL\Desktop\Mental_Health_project\GE
+Report HTML : c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE_report.html
+Suite HTML  : c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE_suite.html
+JSON Report : c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE.json
+
+========================================
+Cell 11
+========================================
+
+Cerberus Validation (processed) Completed
+HTML Report : c:\Users\DELL\Desktop\Mental_Health_project\cerberus_reports\processed_cerberus_report.html
+
+========================================
+Cell 12
+========================================
+
+Pydantic Validation (processed) Completed
+HTML Report : c:\Users\DELL\Desktop\Mental_Health_project\pydantic_reports\processed_pydantic_report.html
+JSON Report : c:\Users\DELL\Desktop\Mental_Health_project\pydantic_reports\processed_pydantic_report.json
+
+========================================
+Cell 13
+========================================
+
+📊 Train Shape: (742, 17)
+📊 Test Shape : (313, 17)
+
+📊 Train Distribution:
+shape: (4, 2)
++---------------+-------+
+| emotion_label | count |
+| ---           | ---   |
+| i64           | u32   |
++=======================+
+| 1             | 340   |
+|---------------+-------|
+| 2             | 108   |
+|---------------+-------|
+| 3             | 93    |
+|---------------+-------|
+| 4             | 201   |
++---------------+-------+
+
+📊 Test Distribution:
+shape: (4, 2)
++---------------+-------+
+| emotion_label | count |
+| ---           | ---   |
+| i64           | u32   |
++=======================+
+| 1             | 148   |
+|---------------+-------|
+| 2             | 36    |
+|---------------+-------|
+| 3             | 47    |
+|---------------+-------|
+| 4             | 82    |
++---------------+-------+
+
+========================================
+Cell 14
+========================================
+Saved: c:\Users\DELL\Desktop\Mental_Health_project\drift_reports\drift_report.txt
+
+📊 DRIFT SUMMARY:
+shape: (5, 9)
++------------+------------+------------+--------------+------------+-----------+-------------+---------+--------+
+| Feature    | Train_Mean | Test_Mean  | Mean_Shift_% | Train_Std  | Test_Std  | Std_Shift_% | P_Value | Status |
+| ---        | ---        | ---        | ---          | ---        | ---       | ---         | ---     | ---    |
+| str        | f64        | f64        | f64          | f64        | f64       | f64         | f64     | str    |
++===============================================================================================================+
+| heart_rate | 80.722528  | 72.98486   | -9.586       | 10.281016  | 11.040835 | 7.391       | 0.0     | Drift  |
+|------------+------------+------------+--------------+------------+-----------+-------------+---------+--------|
+| rmssd      | 47.114682  | 71.994015  | 52.806       | 28.072454  | 38.936685 | 38.701      | 0.0     | Drift  |
+|------------+------------+------------+--------------+------------+-----------+-------------+---------+--------|
+| sdnn       | 67.415941  | 83.814337  | 24.324       | 32.830684  | 38.350413 | 16.813      | 0.0     | Drift  |
+|------------+------------+------------+--------------+------------+-----------+-------------+---------+--------|
+| pnn50      | 21.397116  | 37.388697  | 74.737       | 17.21843   | 21.908625 | 27.239      | 0.0     | Drift  |
+|------------+------------+------------+--------------+------------+-----------+-------------+---------+--------|
+| meannn     | 799.910954 | 917.136845 | 14.655       | 131.294884 | 152.04131 | 15.801      | 0.0     | Drift  |
++------------+------------+------------+--------------+------------+-----------+-------------+---------+--------+
+
+========================================
+Cell 15
+========================================
+
+✅ KS computation done
+
+📄 KS REPORT (TXT):
+
+Feature                  KS_Stat       P_Value     Drift
+--------------------------------------------------------
+heart_rate              0.355235      0.000000     Drift
+rmssd                   0.306632      0.000000     Drift
+sdnn                    0.201188      0.000000     Drift
+pnn50                   0.314520      0.000000     Drift
+meannn                  0.357091      0.000000     Drift
+ecg_std                 0.156382      0.000036     Drift
+ecg_skew                0.000000      1.000000  No Drift
+ecg_max                 0.234346      0.000000     Drift
+ecg_min                 0.256482      0.000000     Drift
+eda_mean                0.269585      0.000000     Drift
+eda_std                 0.115128      0.005271     Drift
+eda_max                 0.264194      0.000000     Drift
+eda_min                 0.270933      0.000000     Drift
+scr_count               0.322593      0.000000     Drift
+scr_amplitude           0.363924      0.000000     Drift
+heart_rate_z            0.101703      0.019289     Drift
+eda_mean_z              0.127808      0.001337     Drift
+
+
+✅ Saved Files:
+TXT  : c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\ks_report.txt
+DOCX : c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\ks_report.docx
+CDF  : c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\cdf_grid.png
+KDE  : c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\kde_grid.png
+
+========================================
+Cell 16
+========================================
+Fitting 5 folds for each of 24 candidates, totalling 120 fits
+
+Best Parameters: {'max_depth': None, 'min_samples_leaf': 2, 'min_samples_split': 2, 'n_estimators': 200}
+
+Accuracy: 0.6837
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       0.79      0.85      0.82       148
+           2       0.83      0.53      0.64        36
+           3       0.60      0.13      0.21        47
+           4       0.52      0.77      0.62        82
+
+    accuracy                           0.68       313
+   macro avg       0.68      0.57      0.57       313
+weighted avg       0.70      0.68      0.66       313
+
+
+Confusion Matrix:
+[[126   3   0  19]
+ [  1  19   4  12]
+ [ 14   0   6  27]
+ [ 18   1   0  63]]
+
+Model Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\randomforest.pkl
+
+========================================
+Cell 17
+========================================
+
+LightGBM Accuracy: 0.6869
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       0.84      0.84      0.84       148
+           2       0.74      0.56      0.63        36
+           3       0.39      0.30      0.34        47
+           4       0.55      0.68      0.61        82
+
+    accuracy                           0.69       313
+   macro avg       0.63      0.60      0.61       313
+weighted avg       0.69      0.69      0.68       313
+
+
+Model saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\lightgbm.pkl
+
+========================================
+Cell 18
+========================================
+Fitting 5 folds for each of 216 candidates, totalling 1080 fits
+
+Best Parameters: {'colsample_bytree': 0.8, 'gamma': 0, 'learning_rate': 0.05, 'max_depth': 4, 'n_estimators': 400, 'subsample': 0.8}
+
+XGBoost Tuned Performance
+Accuracy: 0.7125
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.87      0.84      0.86       148
+           1       0.83      0.53      0.64        36
+           2       0.43      0.28      0.34        47
+           3       0.57      0.80      0.67        82
+
+    accuracy                           0.71       313
+   macro avg       0.67      0.61      0.63       313
+weighted avg       0.72      0.71      0.70       313
+
+
+Confusion Matrix:
+[[125   3   5  15]
+ [  1  19   4  12]
+ [ 11   0  13  23]
+ [  7   1   8  66]]
+
+Saved: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\xgboost.pkl
+
+========================================
+Cell 19
+========================================
+Fitting 5 folds for each of 12 candidates, totalling 60 fits
+
+Best Parameters: {'C': 10, 'gamma': 'scale', 'kernel': 'rbf'}
+
+SVM Tuned Performance
+Accuracy: 0.5942
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           1       0.75      0.73      0.74       148
+           2       0.50      0.50      0.50        36
+           3       0.20      0.06      0.10        47
+           4       0.48      0.70      0.57        82
+
+    accuracy                           0.59       313
+   macro avg       0.48      0.50      0.48       313
+weighted avg       0.57      0.59      0.57       313
+
+
+Confusion Matrix:
+[[108   4   9  27]
+ [  2  18   1  15]
+ [ 20   5   3  19]
+ [ 14   9   2  57]]
+
+Saved: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\svm.pkl
+Saved: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\svm_scaler.pkl
+
+========================================
+Cell 20
+========================================
+
+Available Models: ['lightgbm.pkl', 'randomforest.pkl', 'svm.pkl', 'svm_scaler.pkl', 'xgboost.pkl']
+
+MODEL COMPARISON
+
+shape: (4, 2)
++--------------+----------+
+| Model        | Accuracy |
+| ---          | ---      |
+| str          | f64      |
++=========================+
+| XGBoost      | 0.7125   |
+|--------------+----------|
+| LightGBM     | 0.6869   |
+|--------------+----------|
+| RandomForest | 0.6837   |
+|--------------+----------|
+| SVM          | 0.5942   |
++--------------+----------+
+
+Best Model: XGBoost
+
+========================================
+Cell 21
+========================================
+
+Generating SHAP explanations...
+Using SHAP_DIR: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap
+Detected Model: SVC
+Using KernelExplainer...
+SHAP values computed successfully
+SHAP shape: (50, 17, 4)
+
+Generating SHAP Global Summary Plot...
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_summary.png
+
+Generating SHAP Local Force Plots...
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_1.png
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_2.png
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_3.png
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_4.png
+
+All generated SHAP output files:
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_summary.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_1.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_2.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_3.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_4.png
+
+========================================
+Cell 22
+========================================
+
+Generating LIME explanations...
+LIME Image Dir: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime
+LIME HTML Dir : c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html
+
+LIME PNG generated for class 1
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_1.png
+LIME HTML saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_1.html
+
+LIME PNG generated for class 2
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_2.png
+LIME HTML saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_2.html
+
+LIME PNG generated for class 3
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_3.png
+LIME HTML saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_3.html
+
+LIME PNG generated for class 4
+Saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_4.png
+LIME HTML saved at: c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_4.html
+
+All generated LIME PNG files:
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_1.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_2.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_3.png
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_4.png
+
+All generated LIME HTML files:
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_1.html
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_2.html
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_3.html
+c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_4.html
+
+========================================
+Cell 23
+========================================
+XAI Dir: C:\Users\DELL\Desktop\Mental_Health_project\outputs\xai_report
+
+XAI report generated successfully!
+Saved at: C:\Users\DELL\Desktop\Mental_Health_project\outputs\xai_report\MentalHealth_XAI_Report.docx
+
+========================================
+Cell 24
+========================================
+Streamlit dashboard started at http://localhost:8501
+
+========================================
+Cell 25
+========================================
+
+Mental Health System Output Files:
+  [OK] Processed GE HTML: c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE_report.html
+  [OK] Processed GE JSON: c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE.json
+  [OK] Processed Suite HTML: c:\Users\DELL\Desktop\Mental_Health_project\GE\processed_GE_suite.html
+  [OK] Drift Report: c:\Users\DELL\Desktop\Mental_Health_project\drift_reports\drift_report.txt
+  [OK] KS Report: c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\ks_report.txt
+  [OK] CDF Plot: c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\cdf_grid.png
+  [OK] KDE Plot: c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\kde_grid.png
+  [OK] KS DOCX: c:\Users\DELL\Desktop\Mental_Health_project\ks_reports\ks_report.docx
+  [OK] RF Model: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\randomforest.pkl
+  [OK] LightGBM Model: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\lightgbm.pkl
+  [OK] XGBoost Model: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\xgboost.pkl
+  [OK] SVM Model: c:\Users\DELL\Desktop\Mental_Health_project\outputs\models\svm.pkl
+  [OK] SHAP Summary: c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_summary.png
+  [OK] XAI Report: c:\Users\DELL\Desktop\Mental_Health_project\outputs\xai_report\MentalHealth_XAI_Report.docx
+
+Additional Generated SHAP Files:
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_1.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_2.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_3.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\shap\shap_force_class_4.png
+
+Additional Generated LIME PNG Files:
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_1.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_2.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_3.png
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\lime_class_4.png
+
+Additional Generated LIME HTML Files:
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_1.html
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_2.html
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_3.html
+  c:\Users\DELL\Desktop\Mental_Health_project\outputs\lime\html\lime_class_4.html
